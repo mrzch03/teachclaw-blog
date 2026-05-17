@@ -1,0 +1,39 @@
+/* ClawBox Engineering — restrained aesthetic */
+
+:root {
+  --sl-color-accent-low: #0d3b32;
+  --sl-color-accent: #2a8c7a;
+  --sl-color-accent-high: #b8e4d8;
+}
+
+:root[data-theme='light'] {
+  --sl-color-accent-low: #c2ebe1;
+  --sl-color-accent: #1f6a5c;
+  --sl-color-accent-high: #0d3b32;
+}
+
+/* Long-form reading: more breathing room */
+.sl-markdown-content {
+  line-height: 1.75;
+}
+
+.sl-markdown-content h2 {
+  margin-top: 3rem;
+}
+
+.sl-markdown-content h3 {
+  margin-top: 2rem;
+}
+
+.sl-markdown-content blockquote {
+  border-left-color: var(--sl-color-accent);
+  font-style: normal;
+  color: var(--sl-color-gray-2);
+}
+
+/* Inline code: slightly tinted instead of harsh */
+.sl-markdown-content :not(pre) > code {
+  background-color: var(--sl-color-accent-low);
+  color: var(--sl-color-accent-high);
+  padding: 0.1em 0.35em;
+}

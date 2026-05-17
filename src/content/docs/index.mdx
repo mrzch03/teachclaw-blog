@@ -1,0 +1,41 @@
+---
+title: TeachClaw 工程笔记
+description: 为孩子的 AI 伙伴搭建工程骨架——runtime、行为校准、评估、进化。
+template: splash
+hero:
+  tagline: |
+    每个孩子有一个 AI 伙伴。
+    这里记录我们怎么造它的"骨架"——agent harness。
+  actions:
+    - text: 从序章开始
+      link: /intro/
+      icon: right-arrow
+      variant: primary
+    - text: GitHub
+      link: https://github.com/mrzch03/teachclaw-blog
+      icon: external
+      variant: minimal
+---
+
+import { Card, CardGrid } from '@astrojs/starlight/components';
+
+## 系列索引
+
+<CardGrid>
+  <Card title="I. Runtime 与编排" icon="rocket">
+    Claude Agent SDK、Coder、Temporal 三层切分；休眠唤醒；bg-worker 异步剥离。
+  </Card>
+  <Card title="II. 行为校准" icon="setting">
+    旁听陪伴；让模型自己判静默；alarm 自调度。
+  </Card>
+  <Card title="III. 评估" icon="approve-check">
+    Substrate + Evaluator 产品宪法；Langfuse trace 是行为回放器。
+  </Card>
+  <Card title="IV. 进化" icon="seti:plan">
+    路线图：还没解决的问题、正在尝试的方向。
+  </Card>
+</CardGrid>
+
+---
+
+**作者**：Z.Q. Zhang ｜ TeachClaw engineering ｜ [English](/en/)

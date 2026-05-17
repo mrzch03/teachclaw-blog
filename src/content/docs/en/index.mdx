@@ -1,0 +1,41 @@
+---
+title: TeachClaw Engineering
+description: Building the harness for child-companion agents — runtime, behavior calibration, evaluation, evolution.
+template: splash
+hero:
+  tagline: |
+    Every child gets an AI companion.
+    These are notes on how we build its scaffolding — the agent harness.
+  actions:
+    - text: Start with the foreword
+      link: /en/intro/
+      icon: right-arrow
+      variant: primary
+    - text: GitHub
+      link: https://github.com/mrzch03/teachclaw-blog
+      icon: external
+      variant: minimal
+---
+
+import { Card, CardGrid } from '@astrojs/starlight/components';
+
+## Series
+
+<CardGrid>
+  <Card title="I. Runtime & Orchestration" icon="rocket">
+    Claude Agent SDK, Coder, Temporal — three-layer split; hibernation; bg-worker.
+  </Card>
+  <Card title="II. Behavior Calibration" icon="setting">
+    The overhear companion; letting the model judge silence; alarm self-scheduling.
+  </Card>
+  <Card title="III. Evaluation" icon="approve-check">
+    Substrate + Evaluator: an agent product constitution; Langfuse trace as behavior replay.
+  </Card>
+  <Card title="IV. Evolution" icon="seti:plan">
+    Roadmap: what's unsolved, what we're trying.
+  </Card>
+</CardGrid>
+
+---
+
+**Author**: Z.Q. Zhang ｜ TeachClaw engineering ｜ [简体中文](/)
